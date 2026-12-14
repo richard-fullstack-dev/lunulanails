@@ -26,11 +26,13 @@ body
 #prices tbody th
     background-color: $cell-color
     color: $orange-color
-    font-size: 1.25rem
+    font-size: 1rem
+    width: 50%
 
 // Preise: Details in weißen Zellen
 #prices td
     background-color: white
+    font-size: 0.85rem
 
 #prices ul
     margin-bottom: 0
@@ -38,3 +40,12 @@ body
 // Preise: Text in der Mitte der Zelle
 #prices th, #prices td
     vertical-align: middle
+
+// Preise: Sterne in Gold
+#prices li i
+    color: $gold-color
+
+// Preise: Kleiner Text unter dem Namen
+#prices small
+    color: $text-color
+    display: block
