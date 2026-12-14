@@ -10,3 +10,31 @@ $line-color: rgb(220, 220, 215)
 body
     background-color: $bg-color
     color: $text-color
+
+// Preise: Überschrift in Gold
+#prices h2
+    color: $gold-color
+
+// Preise: Tabelle mit hellem Rahmen
+#prices table
+    border-color: $line-color
+
+// Preise: Kopfzeile und erste Spalte hell
+#prices thead th
+    background-color: $cell-color
+
+#prices tbody th
+    background-color: $cell-color
+    color: $orange-color
+    font-size: 1.25rem
+
+// Preise: Details in weißen Zellen
+#prices td
+    background-color: white
+
+#prices ul
+    margin-bottom: 0
+
+// Preise: Text in der Mitte der Zelle
+#prices th, #prices td
+    vertical-align: middle
