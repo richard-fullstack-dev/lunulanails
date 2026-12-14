@@ -5,6 +5,8 @@ $orange-color: rgb(200, 80, 40)
 $text-color: rgb(20, 15, 5)
 $cell-color: rgb(248, 248, 242)
 $line-color: rgb(220, 220, 215)
+$light-gold-color: rgb(248, 238, 215)
+$soft-gold-color: rgb(228, 202, 140)
 
 // Allgemein: Hintergrund und Textfarbe der Seite
 body
@@ -66,6 +68,27 @@ body
 #home h1
     color: $gold-color
 
-// Navigation: Logos so groß wie der Text
+// Navigation: Logo so groß wie der Text
 .navbar-brand img
     height: 1.5rem
+
+// Knopf in Gold
+.gold-button
+    background-color: $gold-color
+    color: white
+    border-color: $gold-color
+
+// Knopf wird orange
+.gold-button:hover
+    background-color: $orange-color
+    color: white
+    border-color: $orange-color
+
+// Hinweis-Kasten mit feinem Rahmen
+.notice-box
+    background-color: $light-gold-color
+    border: 2px solid $soft-gold-color
+    border-radius: 6px
+    padding: 0.35rem 0.9rem
+    font-size: 0.85rem
+    display: inline-block
