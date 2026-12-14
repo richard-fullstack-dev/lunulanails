@@ -9,6 +9,7 @@ import { ReferencesComponent } from './references/references.component';
 import { AboutComponent } from './about/about.component';
 import { ContactComponent } from './contact/contact.component';
 import { PriceListComponent } from './price-list/price-list.component';
+import { FooterComponent } from './footer/footer.component';
 
 @NgModule({
   declarations: [
@@ -19,7 +20,8 @@ import { PriceListComponent } from './price-list/price-list.component';
     ReferencesComponent,
     AboutComponent,
     ContactComponent,
-    PriceListComponent
+    PriceListComponent,
+    FooterComponent
   ],
   imports: [
     BrowserModule,
