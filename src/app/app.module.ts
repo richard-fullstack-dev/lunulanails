@@ -6,6 +6,7 @@ import { NavbarComponent } from './navbar/navbar.component';
 import { HomeComponent } from './home/home.component';
 import { PricesComponent } from './prices/prices.component';
 import { ReferencesComponent } from './references/references.component';
+import { AboutComponent } from './about/about.component';
 
 @NgModule({
   declarations: [
@@ -13,7 +14,8 @@ import { ReferencesComponent } from './references/references.component';
     NavbarComponent,
     HomeComponent,
     PricesComponent,
-    ReferencesComponent
+    ReferencesComponent,
+    AboutComponent
   ],
   imports: [
     BrowserModule,
