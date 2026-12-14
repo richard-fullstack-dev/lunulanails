@@ -1,27 +1,71 @@
-# Lunulanails
+# Lunulanails – Nagelstudio Gleisdorf
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.3.17.
+Referenzprojekt: eine Webseite für das Nagelstudio von Diana.
 
-## Development server
+Diana und ich kennen uns schon lange. Ich habe die Seite kostenlos als Referenzprojekt für sie gemacht, nach ihrer genauen Beschreibung und ihren Wünschen. Texte und Fotos von Diana benutze ich mit ihrem Einverständnis.
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+Live: https://lunula-nails.web.app
 
-## Code scaffolding
+## Was die Seite zeigt
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+- Startseite mit Studiofoto und WhatsApp-Link
+- Leistungen (Tabelle)
+- Preise (können sich später ändern)
+- Referenzen (sechs Bilder)
+- Über mich
+- Kontakt (WhatsApp und E-Mail)
 
-## Build
+## Technik
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+- Angular 17 (NgModule, TypeScript)
+- Sass (`.sass`)
+- Bootstrap 5 und Bootstrap Icons (per CDN)
+- Firebase Hosting
 
-## Running unit tests
+## Starten
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+1. `npm install`
+2. `ng serve`
+3. Im Browser `http://localhost:4200` öffnen
 
-## Running end-to-end tests
+## Wie diese Seite entstand
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+- Eine Seite mit Komponenten: navbar, home, services, price-list, references, about, contact.
+- Das Menü springt mit Links (`href="#id"`) zu den Bereichen.
+- Jedes Thema hat einen eigenen Branch, jede kleine Änderung einen eigenen Commit.
+- Änderungen kommen nur mit einem Pull Request in den Branch `main`. Auf `main` arbeite ich nicht direkt.
+- Deploy nur von `main`: `ng build` und `firebase deploy --only hosting`.
+- Ich benutze nur Techniken aus meinem Frontend-Kurs. Neue Dinge habe ich vorher abgesprochen.
+- Der Verlauf steht in den Commits und in den Pull Requests.
 
-## Further help
+## Teamarbeit üben
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+Ich habe dieses Projekt zu Hause gemacht, aber so aufgebaut wie in einem Team. So zeige ich, dass ich den Ablauf kenne und sorgfältig arbeite.
+
+- **Branches:** Für jedes Thema gibt es einen eigenen Branch (zum Beispiel `navbar`, `references`, `price-list`). So bleibt `main` immer stabil.
+- **Commits:** Jede kleine Änderung ist ein eigener Commit mit einer kurzen, einfachen Nachricht.
+- **Pull Requests:** Jede Änderung geht über einen Pull Request. Ich schreibe einen Titel und eine kurze Beschreibung und schaue die Änderungen im Tab "Files changed" an.
+- **Merge:** Erst nach der Kontrolle kommt der Branch in `main`. Auf `main` arbeite ich nie direkt.
+- **Kontrolle:** Vor jedem Commit prüfe ich den Branch (`git status`) und die Änderungen (`git diff`). Die Seite schaue ich im Browser an (`ng serve`).
+- **Veröffentlichen:** Ich veröffentliche nur von `main`, nach `ng build`.
+- **Zusammenarbeit:** Diana ist als Collaborator im Repository eingetragen. So ist das Projekt für Teamarbeit vorbereitet.
+
+Ich lerne noch viel und es gibt noch Vieles zu verbessern. Ich versuche aber, jeden Tag ordentlich und genau zu arbeiten. Die einzelnen Schritte kann man in den Commits und in den Pull Requests nachlesen.
+
+## Wo ich KI genutzt habe
+
+- Bilder: Die KI hat die Bilder zugeschnitten, verkleinert und mit dem Logo versehen.
+- Preise: Die KI hat Dianas handgeschriebene Preisnotiz gelesen. Diana und ich haben die Werte geprüft.
+- WhatsApp-Link: Die Idee war von mir, die Adresse `wa.me` hat die KI vorgeschlagen.
+- Code und Texte: Die KI hat Vorschläge gemacht (ganze Dateien, Pull-Request-Texte, Commit-Nachrichten). Ich habe alles eingefügt, im Browser geprüft, mit `git diff` kontrolliert und selbst committet, gepusht und gemergt.
+- Layout, Farben, Reihenfolge und die Entscheidungen, was auf die Seite kommt, kommen von mir.
+- Texte und Fotos sind von Diana.
+
+## Verlauf
+
+Alle Änderungen stehen in den Pull Requests:
+https://github.com/richard-fullstack-dev/lunulanails/pulls?q=is%3Apr+is%3Aclosed
+
+Das Bild zeigt den Anfang des Verlaufs in VS Code (Pull Requests 1 bis 12):
+
+![Git-Verlauf in VS Code](docs/git-graph.png)
